@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# local env / secrets
+.env
+.env.*
+!.env.example
+
+# tooling and chat attachments
+.freebuff/
+.cloud-attachments/
+*.local
